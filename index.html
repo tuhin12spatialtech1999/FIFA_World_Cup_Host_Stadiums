@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_99769b5a1e8104c0d8a4b1208fd345ed {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+             <div style="position: fixed;
+                         top: 15px; left: 50px; width: 400px; height: 45px;
+                         z-index:9999; font-size:20px; font-weight: bold;
+                         background-color: rgba(255, 255, 255, 0.85);
+                         color: #1a1a1a; text-align: center;
+                         line-height: 45px; border-radius: 8px;
+                         box-shadow: 0 0 15px rgba(0,0,0,0.2); font-family: Arial, sans-serif;">
+                 FIFA World Cup Host Stadiums 2026
+             </div>
+             
+    
+            <div class="folium-map" id="map_99769b5a1e8104c0d8a4b1208fd345ed" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_99769b5a1e8104c0d8a4b1208fd345ed = L.map(
+                "map_99769b5a1e8104c0d8a4b1208fd345ed",
+                {
+                    center: [37.0902, -95.7129],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_882ed269ce725d1b40c18015150136ac = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u00a9 Esri \u2014 Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_882ed269ce725d1b40c18015150136ac.addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var marker_cc96f6ad43eaaba21a90ddd87c6b5028 = L.marker(
+                [37.4033, -121.9694],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_52aaf56e4cd24bc50fcad42a39e8855b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0409af3b9beb29a83aca52a2590ba6a3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6e891ff419e57105f0eb2af1b6873984 = $(`<div id="html_6e891ff419e57105f0eb2af1b6873984" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Levi's Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>San Francisco Bay Area</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>70,909</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>6</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>37.4033, -121.9694</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Levi%27s+Stadium+Santa+Clara" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_0409af3b9beb29a83aca52a2590ba6a3.setContent(html_6e891ff419e57105f0eb2af1b6873984);
+            
+        
+
+        marker_cc96f6ad43eaaba21a90ddd87c6b5028.bindPopup(popup_0409af3b9beb29a83aca52a2590ba6a3)
+        ;
+
+        
+    
+    
+            marker_cc96f6ad43eaaba21a90ddd87c6b5028.bindTooltip(
+                `<div>
+                     Levi's Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cc96f6ad43eaaba21a90ddd87c6b5028.setIcon(icon_52aaf56e4cd24bc50fcad42a39e8855b);
+            
+    
+            var marker_2beceb80ecd2ff180037dbae721eb4ec = L.marker(
+                [40.8128, -74.0742],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_9d939c425630ea51d6cc63d0c7cbbb9d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22613cd08817018382c6da19b1660e99 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e2a5df18293e72cf5563c2e30b20dfc8 = $(`<div id="html_e2a5df18293e72cf5563c2e30b20dfc8" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">MetLife Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>New York/New Jersey</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>82,500</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>8</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>40.8128, -74.0742</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=MetLife+Stadium+East+Rutherford" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_22613cd08817018382c6da19b1660e99.setContent(html_e2a5df18293e72cf5563c2e30b20dfc8);
+            
+        
+
+        marker_2beceb80ecd2ff180037dbae721eb4ec.bindPopup(popup_22613cd08817018382c6da19b1660e99)
+        ;
+
+        
+    
+    
+            marker_2beceb80ecd2ff180037dbae721eb4ec.bindTooltip(
+                `<div>
+                     MetLife Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2beceb80ecd2ff180037dbae721eb4ec.setIcon(icon_9d939c425630ea51d6cc63d0c7cbbb9d);
+            
+    
+            var marker_73813b1beb477b540ff2b41bbf83d0b5 = L.marker(
+                [32.7473, -97.0928],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_b08087b816429941b61d6aafc21c6181 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2d95e7bf9116c285217c9f7f2f4cdb00 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f2488eedf727a23c682769b9cbc8d246 = $(`<div id="html_f2488eedf727a23c682769b9cbc8d246" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">AT&T Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Dallas</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>94,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>9</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>32.7473, -97.0928</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=AT%26T+Stadium+Arlington" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_2d95e7bf9116c285217c9f7f2f4cdb00.setContent(html_f2488eedf727a23c682769b9cbc8d246);
+            
+        
+
+        marker_73813b1beb477b540ff2b41bbf83d0b5.bindPopup(popup_2d95e7bf9116c285217c9f7f2f4cdb00)
+        ;
+
+        
+    
+    
+            marker_73813b1beb477b540ff2b41bbf83d0b5.bindTooltip(
+                `<div>
+                     AT&T Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73813b1beb477b540ff2b41bbf83d0b5.setIcon(icon_b08087b816429941b61d6aafc21c6181);
+            
+    
+            var marker_42279e60ca8531af28de24643fd7e764 = L.marker(
+                [33.7554, -84.4008],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_4a3b2ac80a0f53cd53a1063a5483675a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5c4255a2ec65311b4b7e35403bb4af0f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9f892f8d365ccdbf71c32eac3f838602 = $(`<div id="html_9f892f8d365ccdbf71c32eac3f838602" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Mercedes-Benz Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Atlanta</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>75,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>8</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>33.7554, -84.4008</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Mercedes-Benz+Stadium+Atlanta" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_5c4255a2ec65311b4b7e35403bb4af0f.setContent(html_9f892f8d365ccdbf71c32eac3f838602);
+            
+        
+
+        marker_42279e60ca8531af28de24643fd7e764.bindPopup(popup_5c4255a2ec65311b4b7e35403bb4af0f)
+        ;
+
+        
+    
+    
+            marker_42279e60ca8531af28de24643fd7e764.bindTooltip(
+                `<div>
+                     Mercedes-Benz Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_42279e60ca8531af28de24643fd7e764.setIcon(icon_4a3b2ac80a0f53cd53a1063a5483675a);
+            
+    
+            var marker_30eaab975dfdedc7c8c0a03f79ef2bc5 = L.marker(
+                [33.9535, -118.339],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_0e9c2ef6663df341175417192fa63c58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d4c02f4c60901e357b44c3331efd4a9c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7dc2948481fcef1f2615530fea2a9dd1 = $(`<div id="html_7dc2948481fcef1f2615530fea2a9dd1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">SoFi Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Los Angeles</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>70,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>8</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>33.9535, -118.339</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=SoFi+Stadium+Inglewood" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_d4c02f4c60901e357b44c3331efd4a9c.setContent(html_7dc2948481fcef1f2615530fea2a9dd1);
+            
+        
+
+        marker_30eaab975dfdedc7c8c0a03f79ef2bc5.bindPopup(popup_d4c02f4c60901e357b44c3331efd4a9c)
+        ;
+
+        
+    
+    
+            marker_30eaab975dfdedc7c8c0a03f79ef2bc5.bindTooltip(
+                `<div>
+                     SoFi Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_30eaab975dfdedc7c8c0a03f79ef2bc5.setIcon(icon_0e9c2ef6663df341175417192fa63c58);
+            
+    
+            var marker_909470d8f2bc31ef6e3d0e775363ceba = L.marker(
+                [47.5952, -122.3316],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_74761dfcefc3feb97621736f356d6dfa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8895f3f2552d4467c6c6cddf8014b955 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_70bbe0d4785f17e4bf78d233d1986ef2 = $(`<div id="html_70bbe0d4785f17e4bf78d233d1986ef2" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Lumen Field</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Seattle</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>69,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>6</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>47.5952, -122.3316</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Lumen+Field+Seattle" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_8895f3f2552d4467c6c6cddf8014b955.setContent(html_70bbe0d4785f17e4bf78d233d1986ef2);
+            
+        
+
+        marker_909470d8f2bc31ef6e3d0e775363ceba.bindPopup(popup_8895f3f2552d4467c6c6cddf8014b955)
+        ;
+
+        
+    
+    
+            marker_909470d8f2bc31ef6e3d0e775363ceba.bindTooltip(
+                `<div>
+                     Lumen Field
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_909470d8f2bc31ef6e3d0e775363ceba.setIcon(icon_74761dfcefc3feb97621736f356d6dfa);
+            
+    
+            var marker_2c2805194d178c88b6be5e648c573991 = L.marker(
+                [42.0909, -71.2643],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_11e08656c433ed307a08060a36a27a23 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ddd11662b9d9229210d24460bd90f876 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_90fa31f28236736a9482c9ee250779d3 = $(`<div id="html_90fa31f28236736a9482c9ee250779d3" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Gillette Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Boston</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>65,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>7</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>42.0909, -71.2643</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Gillette+Stadium+Foxborough" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_ddd11662b9d9229210d24460bd90f876.setContent(html_90fa31f28236736a9482c9ee250779d3);
+            
+        
+
+        marker_2c2805194d178c88b6be5e648c573991.bindPopup(popup_ddd11662b9d9229210d24460bd90f876)
+        ;
+
+        
+    
+    
+            marker_2c2805194d178c88b6be5e648c573991.bindTooltip(
+                `<div>
+                     Gillette Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2c2805194d178c88b6be5e648c573991.setIcon(icon_11e08656c433ed307a08060a36a27a23);
+            
+    
+            var marker_758d9776173a674f8169b5fe67bb2fbd = L.marker(
+                [29.6847, -95.4082],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_0dbb3c53203a31f38c85b94b5e5eee5d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_806f636c39d4927a539a3021f4ceda9a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6ac53a66f1ce50fd3493b82cad3d26ba = $(`<div id="html_6ac53a66f1ce50fd3493b82cad3d26ba" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">NRG Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Houston</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>72,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>7</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>29.6847, -95.4082</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=NRG+Stadium+Houston" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_806f636c39d4927a539a3021f4ceda9a.setContent(html_6ac53a66f1ce50fd3493b82cad3d26ba);
+            
+        
+
+        marker_758d9776173a674f8169b5fe67bb2fbd.bindPopup(popup_806f636c39d4927a539a3021f4ceda9a)
+        ;
+
+        
+    
+    
+            marker_758d9776173a674f8169b5fe67bb2fbd.bindTooltip(
+                `<div>
+                     NRG Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_758d9776173a674f8169b5fe67bb2fbd.setIcon(icon_0dbb3c53203a31f38c85b94b5e5eee5d);
+            
+    
+            var marker_88af4f40bbc8f629411d622c107f8e57 = L.marker(
+                [39.0489, -94.484],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_370f34e1cc2f626f9fe6140408426960 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90fafecbc4a3cc81788c738ef38748d3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_586fa2ac184964b0616d8ba189c0a024 = $(`<div id="html_586fa2ac184964b0616d8ba189c0a024" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Arrowhead Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Kansas City</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>73,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>6</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>39.0489, -94.484</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Arrowhead+Stadium+Kansas+City" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_90fafecbc4a3cc81788c738ef38748d3.setContent(html_586fa2ac184964b0616d8ba189c0a024);
+            
+        
+
+        marker_88af4f40bbc8f629411d622c107f8e57.bindPopup(popup_90fafecbc4a3cc81788c738ef38748d3)
+        ;
+
+        
+    
+    
+            marker_88af4f40bbc8f629411d622c107f8e57.bindTooltip(
+                `<div>
+                     Arrowhead Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_88af4f40bbc8f629411d622c107f8e57.setIcon(icon_370f34e1cc2f626f9fe6140408426960);
+            
+    
+            var marker_a86e559a3f275db9308a4c971db3d932 = L.marker(
+                [25.958, -80.2389],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_21ffeb9220856b03b83d6235425e57fe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ebfab3c783a8f07850a3dfe6d5da7de = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0f5c65c9958d89fdfa8e2843e9142d5b = $(`<div id="html_0f5c65c9958d89fdfa8e2843e9142d5b" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Hard Rock Stadium</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Miami</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>65,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>7</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>25.958, -80.2389</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Hard+Rock+Stadium+Miami" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_7ebfab3c783a8f07850a3dfe6d5da7de.setContent(html_0f5c65c9958d89fdfa8e2843e9142d5b);
+            
+        
+
+        marker_a86e559a3f275db9308a4c971db3d932.bindPopup(popup_7ebfab3c783a8f07850a3dfe6d5da7de)
+        ;
+
+        
+    
+    
+            marker_a86e559a3f275db9308a4c971db3d932.bindTooltip(
+                `<div>
+                     Hard Rock Stadium
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a86e559a3f275db9308a4c971db3d932.setIcon(icon_21ffeb9220856b03b83d6235425e57fe);
+            
+    
+            var marker_288eb2206b17f3180ab77556886313db = L.marker(
+                [39.9008, -75.1675],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_25fb1e6f7d3ad41028759c2d195f2148 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a39e625f03ac62b26afd5830198bf623 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_128f96794795a360c918bc7b3baf49ba = $(`<div id="html_128f96794795a360c918bc7b3baf49ba" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Lincoln Financial Field</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Philadelphia</td></tr>             <tr><td><b>Country:</b></td><td>USA</td></tr>             <tr><td><b>Capacity:</b></td><td>69,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>6</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>39.9008, -75.1675</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Lincoln+Financial+Field+Philadelphia" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_a39e625f03ac62b26afd5830198bf623.setContent(html_128f96794795a360c918bc7b3baf49ba);
+            
+        
+
+        marker_288eb2206b17f3180ab77556886313db.bindPopup(popup_a39e625f03ac62b26afd5830198bf623)
+        ;
+
+        
+    
+    
+            marker_288eb2206b17f3180ab77556886313db.bindTooltip(
+                `<div>
+                     Lincoln Financial Field
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_288eb2206b17f3180ab77556886313db.setIcon(icon_25fb1e6f7d3ad41028759c2d195f2148);
+            
+    
+            var marker_53274385db3c66aec695e43e0567dea8 = L.marker(
+                [43.6328, -79.4186],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_aa1a562972ccde37e07b8aa35cd6001c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_771ea00eae5f5b847fde6980279ee4f0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_298e4216ad618b8f33eeb7dbde6c7fd4 = $(`<div id="html_298e4216ad618b8f33eeb7dbde6c7fd4" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">BMO Field</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Toronto</td></tr>             <tr><td><b>Country:</b></td><td>Canada</td></tr>             <tr><td><b>Capacity:</b></td><td>45,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>6</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>43.6328, -79.4186</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=BMO+Field+Toronto" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_771ea00eae5f5b847fde6980279ee4f0.setContent(html_298e4216ad618b8f33eeb7dbde6c7fd4);
+            
+        
+
+        marker_53274385db3c66aec695e43e0567dea8.bindPopup(popup_771ea00eae5f5b847fde6980279ee4f0)
+        ;
+
+        
+    
+    
+            marker_53274385db3c66aec695e43e0567dea8.bindTooltip(
+                `<div>
+                     BMO Field
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_53274385db3c66aec695e43e0567dea8.setIcon(icon_aa1a562972ccde37e07b8aa35cd6001c);
+            
+    
+            var marker_9ea911b34474ee3adf21e32b3d334d72 = L.marker(
+                [49.2768, -123.112],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_2c37ba083f75f2a4cc38b10e54e5be6c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6d254fbc8fde8b23ec0541c5b51fde17 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ab60dc70394c89217d20a65c911c4185 = $(`<div id="html_ab60dc70394c89217d20a65c911c4185" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">BC Place</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Vancouver</td></tr>             <tr><td><b>Country:</b></td><td>Canada</td></tr>             <tr><td><b>Capacity:</b></td><td>54,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>7</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>49.2768, -123.112</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=BC+Place+Vancouver" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_6d254fbc8fde8b23ec0541c5b51fde17.setContent(html_ab60dc70394c89217d20a65c911c4185);
+            
+        
+
+        marker_9ea911b34474ee3adf21e32b3d334d72.bindPopup(popup_6d254fbc8fde8b23ec0541c5b51fde17)
+        ;
+
+        
+    
+    
+            marker_9ea911b34474ee3adf21e32b3d334d72.bindTooltip(
+                `<div>
+                     BC Place
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9ea911b34474ee3adf21e32b3d334d72.setIcon(icon_2c37ba083f75f2a4cc38b10e54e5be6c);
+            
+    
+            var marker_7230b88eb3c3ce78b16c984863a27da5 = L.marker(
+                [19.3031, -99.1506],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_2c3e45e0d69d41187f41b237217efd70 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_99abc13e38f8d4f3a762cb38deea2961 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bf2999f0e81b30a7ce0d72dad50928b1 = $(`<div id="html_bf2999f0e81b30a7ce0d72dad50928b1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Estadio Azteca</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Mexico City</td></tr>             <tr><td><b>Country:</b></td><td>Mexico</td></tr>             <tr><td><b>Capacity:</b></td><td>83,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>5</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>19.3031, -99.1506</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Estadio+Azteca+Mexico+City" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_99abc13e38f8d4f3a762cb38deea2961.setContent(html_bf2999f0e81b30a7ce0d72dad50928b1);
+            
+        
+
+        marker_7230b88eb3c3ce78b16c984863a27da5.bindPopup(popup_99abc13e38f8d4f3a762cb38deea2961)
+        ;
+
+        
+    
+    
+            marker_7230b88eb3c3ce78b16c984863a27da5.bindTooltip(
+                `<div>
+                     Estadio Azteca
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7230b88eb3c3ce78b16c984863a27da5.setIcon(icon_2c3e45e0d69d41187f41b237217efd70);
+            
+    
+            var marker_7f93595671df22701a4e27b5b7bc8456 = L.marker(
+                [20.6817, -103.4628],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_011d8fae527c0166ddae992d22e703f2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a67d621524f431cc484c06468e07ddde = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_280c3fba068724c6b27aec04316077a7 = $(`<div id="html_280c3fba068724c6b27aec04316077a7" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Estadio Akron</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Guadalajara</td></tr>             <tr><td><b>Country:</b></td><td>Mexico</td></tr>             <tr><td><b>Capacity:</b></td><td>48,000</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>4</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>20.6817, -103.4628</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Estadio+Akron+Guadalajara" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_a67d621524f431cc484c06468e07ddde.setContent(html_280c3fba068724c6b27aec04316077a7);
+            
+        
+
+        marker_7f93595671df22701a4e27b5b7bc8456.bindPopup(popup_a67d621524f431cc484c06468e07ddde)
+        ;
+
+        
+    
+    
+            marker_7f93595671df22701a4e27b5b7bc8456.bindTooltip(
+                `<div>
+                     Estadio Akron
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7f93595671df22701a4e27b5b7bc8456.setIcon(icon_011d8fae527c0166ddae992d22e703f2);
+            
+    
+            var marker_d426d20e2154cb3069b1759052983d54 = L.marker(
+                [25.6692, -100.2447],
+                {
+}
+            ).addTo(map_99769b5a1e8104c0d8a4b1208fd345ed);
+        
+    
+            var icon_86cb6da02a07cbe723512b87d49cccd0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5cc7949cb9c6c95acbe866223548fd39 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f2fe1f0f6cbcca444425801ee9afcd7f = $(`<div id="html_f2fe1f0f6cbcca444425801ee9afcd7f" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; width: 240px; color: #333;">         <h4 style="margin: 0 0 8px 0; color: #0056b3; border-bottom: 2px solid #eee; padding-bottom: 4px;">Estadio BBVA</h4>         <table style="width: 100%; font-size: 12px; border-collapse: collapse;">             <tr><td><b>City:</b></td><td>Monterrey</td></tr>             <tr><td><b>Country:</b></td><td>Mexico</td></tr>             <tr><td><b>Capacity:</b></td><td>53,500</td></tr>             <tr><td><b>Matches Hosted:</b></td><td>4</td></tr>             <tr><td><b>Lat, Lon:</b></td><td>25.6692, -100.2447</td></tr>         </table>         <div style="margin-top: 12px; text-align: center;">             <a href="https://www.google.com/maps/search/?api=1&query=Estadio+BBVA+Guadalupe" target="_blank"                style="background-color: #28a745; color: white; padding: 6px 12px;                       text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 12px; display: inline-block;">                 🌐 View on Google Maps             </a>         </div>     </div>     </div>`)[0];
+                popup_5cc7949cb9c6c95acbe866223548fd39.setContent(html_f2fe1f0f6cbcca444425801ee9afcd7f);
+            
+        
+
+        marker_d426d20e2154cb3069b1759052983d54.bindPopup(popup_5cc7949cb9c6c95acbe866223548fd39)
+        ;
+
+        
+    
+    
+            marker_d426d20e2154cb3069b1759052983d54.bindTooltip(
+                `<div>
+                     Estadio BBVA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d426d20e2154cb3069b1759052983d54.setIcon(icon_86cb6da02a07cbe723512b87d49cccd0);
+            
+    
+            // Access the Folium Map object dynamically
+            var mapInstance = map_99769b5a1e8104c0d8a4b1208fd345ed;
+            
+            // Build the selector dropdown HTML string
+            var menuHtml = `
+                <div style="position: fixed; top: 75px; left: 50px; width: 400px; z-index: 9999; font-family: Arial, sans-serif;">
+                    <select id="stadium-selector" onchange="focusOnStadium(this.value)" 
+                            style="width: 100%; padding: 10px; font-size: 14px; font-weight: bold;
+                                   border-radius: 8px; box-shadow: 0 0 15px rgba(0,0,0,0.2); 
+                                   border: 1px solid #ccc; background-color: rgba(255, 255, 255, 0.9); 
+                                   color: #333; cursor: pointer;">
+                        <option value="">⚽ -- World Cup Host Stadiums --</option>
+                        
+                        <option value="37.4033,-121.9694">Levi's Stadium (San Francisco Bay Area)</option>
+                        
+                        <option value="40.8128,-74.0742">MetLife Stadium (New York/New Jersey)</option>
+                        
+                        <option value="32.7473,-97.0928">AT&T Stadium (Dallas)</option>
+                        
+                        <option value="33.7554,-84.4008">Mercedes-Benz Stadium (Atlanta)</option>
+                        
+                        <option value="33.9535,-118.339">SoFi Stadium (Los Angeles)</option>
+                        
+                        <option value="47.5952,-122.3316">Lumen Field (Seattle)</option>
+                        
+                        <option value="42.0909,-71.2643">Gillette Stadium (Boston)</option>
+                        
+                        <option value="29.6847,-95.4082">NRG Stadium (Houston)</option>
+                        
+                        <option value="39.0489,-94.484">Arrowhead Stadium (Kansas City)</option>
+                        
+                        <option value="25.958,-80.2389">Hard Rock Stadium (Miami)</option>
+                        
+                        <option value="39.9008,-75.1675">Lincoln Financial Field (Philadelphia)</option>
+                        
+                        <option value="43.6328,-79.4186">BMO Field (Toronto)</option>
+                        
+                        <option value="49.2768,-123.112">BC Place (Vancouver)</option>
+                        
+                        <option value="19.3031,-99.1506">Estadio Azteca (Mexico City)</option>
+                        
+                        <option value="20.6817,-103.4628">Estadio Akron (Guadalajara)</option>
+                        
+                        <option value="25.6692,-100.2447">Estadio BBVA (Monterrey)</option>
+                        
+                    </select>
+                </div>
+            `;
+            
+            // Append the dropdown seamlessly inside the DOM body
+            document.body.insertAdjacentHTML('beforeend', menuHtml);
+            
+            // JS Handler function to automatically shift map focus and zoom in close
+            window.focusOnStadium = function(coordinates) {
+                if (!coordinates) return;
+                var targetLatLng = coordinates.split(',').map(Number);
+                mapInstance.setView(targetLatLng, 15, { animate: true, duration: 1.5 });
+            };
+            
+</script>
+</html>
